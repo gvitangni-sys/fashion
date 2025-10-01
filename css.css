@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Lexend", sans-serif;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 10%;
+}
+
+body {
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.06), rgb(255, 65, 128)),
+    url(tamara.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+.logo {
+  padding-right: 30px;
+}
+.nav__link {
+  font-size: 30px;
+  color: #fff;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.nav__list .nav__link {
+  margin: 0 10px;
+  font-size: 20px;
+  transition: 0.5s;
+}
+.nav__list .nav__link:hover {
+  color: #ff4081;
+  transform: scale(1.1);
+}
+
+.nav__list .nav__link:first-child {
+  color: #ff4081;
+}
+
+.buttons__link {
+  font-size: 20px;
+}
+
+.buttons__link a {
+  background: transparent;
+  color: #ff4081;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.btn__link {
+  padding: 15px 30px;
+  color: #fff;
+  background: #ff4081;
+  border: 0;
+  border-radius: 10px;
+}
+
+/* home */
+
+.home {
+  height: calc(100vh - 90px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.title {
+  font-size: 60px;
+  font-weight: bold;
+  color: #fff;
+  line-height: 60px;
+  margin-bottom: 10px;
+}
+
+.pargh {
+  color: #fff;
+  line-height: 25px;
+  font-size: 20px;
+  margin: 10px 0;
+  padding: 20px;
+}
+.call_to_action {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav_btn {
+  background: transparent;
+  border: 1px solid #fff;
+}
+.menu__opener,
+.sidebare {
+  display: none;
+}
+
+@media (max-width: 1139px) {
+  header {
+    padding: 20px 5%;
+    position: relative;
+  }
+  .title {
+    font-size: 30px;
+    line-height: 30px;
+  }
+  .pargh {
+    font-size: 15px;
+  }
+  .call_to_action {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+  .call_to_action .btn__link {
+    width: 90%;
+  }
+  .buttons__link,
+  .nav__menu {
+    display: none;
+  }
+  .menu__opener,
+  .sidebare {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 40px;
+  }
+  .sidebare {
+    height: 100%;
+    background: #ff4081;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    position: fixed;
+    padding-top: 60px;
+    transition: 0.5s;
+    width: 0;
+  }
+  .nav__list {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+  }
+  .nav__list .nav__link {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    transition: 0.5s;
+  }
+  .nav__list .nav__link:hover {
+    background: #f4f4f4;
+    border-radius: 10px;
+    color: #000;
+    font-weight: bold;
+    padding-left: 30px;
+  }
+  .nav__close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: #f4f4f4;
+    cursor: pointer;
+  }
+  .nav__list .nav__link.active {
+    color: #f4f4f4;
+  }
+  .nav__list .nav__link.active:hover {
+    color: #000;
+  }
+}

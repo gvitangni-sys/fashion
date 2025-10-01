@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HCJ</title>
+    <link rel="icon" href="" />
+    <link rel="stylesheet" href="css.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="#" class="nav__link">FashionRecruit</a>
+      </div>
+
+      <div class="nav__menu">
+        <ul class="nav__list">
+          <a href="" class="nav__link">Home</a>
+          <a href="" class="nav__link">About</a>
+          <a href="#" class="nav__link">Contact</a>
+          <a href="" class="nav__link">FAQ</a>
+        </ul>
+      </div>
+
+      <div class="buttons__link">
+        <a href="#">connexion</a>
+        <button class="btn__link">s'inscrire</button>
+      </div>
+    </header>
+
+    <div class="sidebare" id="mySidebare">
+      <div class="nav__close" onclick="navClose()">
+        <i class="fa-solid fa-xmark"></i>
+      </div>
+
+      <ul class="nav__list">
+        <a href="" class="nav__link active">Home</a>
+        <a href="" class="nav__link">About</a>
+        <a href="#" class="nav__link">Contact</a>
+        <a href="" class="nav__link">FAQ</a>
+      </ul>
+    </div>
+
+    <div class="menu__opener" onclick="navOpener()">
+      <button class="btn__link">Menu</button>
+    </div>
+
+    <section class="home" id="home">
+      <div class="content">
+        <h1 class="title">
+          FashionRecru connecte <br />
+          les talents <br />
+          les plus prometteurs de l'industrie
+        </h1>
+        <p class="pargh">
+          Votre carrière dans la mode commence ici, <br />
+          Que vous soyez créateur, styliste, marketeur ou manager, trouvez
+          l'opportunité qui correspond à votre passion.
+        </p>
+
+        <div class="call_to_action">
+          <button class="btn__link">Postuler maintenant</button>
+          <button class="btn__link nav_btn">En savoir plus</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="js.js"></script>
+  </body>
+</html>
